@@ -1,0 +1,11 @@
+# henderson-labs local ignores (40ea0d)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+*.log
