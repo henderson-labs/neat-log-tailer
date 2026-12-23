@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neat-log-tailer"
+version = "0.1.6"
+description = "Lightweight Python CLI utility (40ea0d) for log tailer with clean stdout formatting."
+authors = [{ name = "henderson-labs" }]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+log-tailer = "log_tailer.cli:main"
